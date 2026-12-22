@@ -116,7 +116,7 @@ Paulista, PE 📍
       <img src="./img/spacer.png" width="380" height="1" alt=""/>
       <p align="center"><img height="40" src="https://img.shields.io/badge/🏙️_CONFLUÊNCIA-F5B800?style=for-the-badge&logoColor=white"/></p>
       <p>Plataforma cívica do Recife: o cidadão<br/>relata problemas num mapa 3D e o poder<br/>público responde e publica a obra.</p>
-      <p><b>Papel:</b> Líder da equipe<br/>🎓 Projeto do 4º período (time de 3)<br/><b>Período:</b> Out a Nov 2026</p>
+      <p><b>Papel:</b> Líder da equipe<br/>🎓 Projeto do 4º período (time de 3)<br/><b>Período:</b> Out a Dez 2026</p>
       <p><img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,supabase" height="36"/></p>
       <p><a href="https://github.com/joaobatis1a/confluencia"><img src="https://img.shields.io/badge/Repositório-171515?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://confluencia-liart.vercel.app"><img src="https://img.shields.io/badge/Ver_Demo-F5B800?style=for-the-badge&logoColor=white"/></a></p>
     </td>
@@ -170,9 +170,9 @@ Paulista, PE 📍
       <img src="./img/spacer.png" width="380" height="1" alt=""/>
       <p align="center"><img height="40" src="https://img.shields.io/badge/📚_PRAXIS-14B8A6?style=for-the-badge&logoColor=white"/></p>
       <p>Gestão do conhecimento corporativo:<br/>documentos, procedimentos e avisos<br/>num lugar só, com acesso por cargo.</p>
-      <p><b>Papel:</b> Desenvolvedor Full-stack<br/>🏢 Nasceu na minha rotina no Grupo ACLF<br/><b>Período:</b> Mai a Jul 2026</p>
+      <p><b>Papel:</b> Desenvolvedor Full-stack<br/>🏢 Nasceu na minha rotina no Grupo ACLF<br/><b>Período:</b> Jul a Dez 2026</p>
       <p><img src="https://skillicons.dev/icons?i=react,ts,tailwind,supabase,vite" height="36"/></p>
-      <p><a href="https://github.com/joaobatis1a/praxis"><img src="https://img.shields.io/badge/Repositório-171515?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://demo-praxis.vercel.app/"><img src="https://img.shields.io/badge/Ver_Demo-14B8A6?style=for-the-badge&logoColor=white"/></a></p>
+      <p><a href="https://github.com/joaobatis1a/praxis"><img src="https://img.shields.io/badge/Repositório-171515?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://praxis-ged.vercel.app/"><img src="https://img.shields.io/badge/Ver_Demo-14B8A6?style=for-the-badge&logoColor=white"/></a></p>
     </td>
     <td width="50%" valign="top">
       <img src="./img/spacer.png" width="380" height="1" alt=""/>

@@ -11,13 +11,13 @@
 
 </div>
 
-Sou desenvolvedor front-end, no 5º período de Análise e Desenvolvimento de Sistemas na **UNIFAFIRE**, em Paulista, PE. Levo produtos do Figma ao deploy com **React, Next.js e TypeScript**, e cuido do banco no Supabase nos projetos solo. **Busco estágio em front-end.**
+Sou desenvolvedor front-end de Paulista, PE, técnico em TI pelo Senac e no 5º período de Análise e Desenvolvimento de Sistemas na **UNIFAFIRE**. Levo produtos do Figma ao deploy com **React, Next.js e TypeScript**, e cuido do banco no Supabase nos projetos solo. **Busco estágio em front-end.**
 
 - **4 projetos com 1º lugar** em banca da UNIFAFIRE
 - **Liderança de equipes** como Scrum Master, líder técnico e Product Owner
 - **13 projetos no ar**, e um deles eu uso no meu próprio trabalho
 
-## Destaques
+## Projetos
 
 <table>
 <tr>
@@ -70,19 +70,73 @@ Sou desenvolvedor front-end, no 5º período de Análise e Desenvolvimento de Si
 <p><a href="https://limpattack.vercel.app"><b>Jogar</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/limpattack">Código</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ponte-demo.vercel.app"><img src="https://raw.githubusercontent.com/joaobatis1a/ponte/main/docs/img/preview.png" width="100%" alt="P.O.N.T.E. no computador e no celular"></a>
+<h3>P.O.N.T.E.</h3>
+<p>🏆 <b>1º lugar em Melhor Ideia</b></p>
+<p>Transforma o que jovens já sabem fazer em habilidades reconhecidas por empresas, com um caranguejo assistente. Em equipe de 5, liderei o front-end e fui Scrum Master.</p>
+<p><sub>HTML · CSS · JavaScript · FastAPI · MongoDB · Figma</sub></p>
+<p><a href="https://ponte-demo.vercel.app"><b>Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/ponte">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://benevo-demo.vercel.app"><img src="https://raw.githubusercontent.com/joaobatis1a/benevo/main/docs/img/preview.png" width="100%" alt="Benevo no computador e no celular"></a>
+<h3>Benevo</h3>
+<p>🏆 <b>2º lugar geral e 1º lugar em Alinhamento com a ODS</b></p>
+<p>Doações de roupas, calçados e brinquedos, com uma área para doador, beneficiário e ONG. Liderei o front-end e fui Scrum Master em todos os sprints.</p>
+<p><sub>HTML · CSS · JavaScript · Java · MongoDB</sub></p>
+<p><a href="https://benevo-demo.vercel.app"><b>Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/benevo">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vessa-atelie.vercel.app"><img src="assets/card-vessa.jpg" width="100%" alt="VESSA no computador e no celular"></a>
+<h3>VESSA</h3>
+<p>Landing page de uma marca fictícia de moda, com um fio animado que acompanha a rolagem do logo ao rodapé. Os pedidos viram uma mensagem de WhatsApp.</p>
+<p><sub>Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Lenis</sub></p>
+<p><a href="https://vessa-atelie.vercel.app"><b>Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/vessa">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://ninabrinquedos-mvp.vercel.app"><img src="assets/card-nina.jpg" width="100%" alt="Nina Brinquedos no computador e no celular"></a>
+<h3>Nina Brinquedos</h3>
+<p>Loja virtual de uma marca fictícia, com busca, filtros, carrinho, favoritos e checkout simulado em etapas. Fiz sozinho, só no front-end.</p>
+<p><sub>Next.js · React · TypeScript · Tailwind CSS · React Hook Form · Zod</sub></p>
+<p><a href="https://ninabrinquedos-mvp.vercel.app"><b>Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/ninabrinquedos">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rafa-portfolio-eta.vercel.app"><img src="assets/card-rafaela.jpg" width="100%" alt="Rafaela Ferreira no computador e no celular"></a>
+<h3>Rafaela Ferreira</h3>
+<p>Site de uma página para uma arquiteta de espaços comerciais, com uma maquete 3D que se monta na rolagem. Projeto de portfólio, não é o site oficial.</p>
+<p><sub>React · TypeScript · Vite · Tailwind CSS · Framer Motion · Three.js</sub></p>
+<p><a href="https://rafa-portfolio-eta.vercel.app"><b>Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/rafa-portfolio">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://alvorada-verde.vercel.app"><img src="assets/card-alvorada.jpg" width="100%" alt="Alvorada Verde no computador e no celular"></a>
+<h3>Alvorada Verde</h3>
+<p>Redesign do site de uma incorporadora fictícia: uma janela em arco abre na rolagem e cada imóvel tem a própria página.</p>
+<p><sub>Next.js · React · TypeScript · Tailwind CSS · Motion · Lenis</sub></p>
+<p><a href="https://alvorada-verde.vercel.app"><b>Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/alvoradaverde-page">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dribloucaiu-landing.vercel.app"><img src="assets/card-driblou.jpg" width="100%" alt="Driblou Caiu no computador e no celular"></a>
+<h3>Driblou Caiu</h3>
+<p>Site oficial de um clube de Pro Clubs no EA FC 26, com elenco, esquema tático e resultados. Um painel com senha atualiza tudo sem mexer no código.</p>
+<p><sub>TanStack Start · React · TypeScript · Tailwind CSS · Framer Motion · Upstash Redis</sub></p>
+<p><a href="https://dribloucaiu-landing.vercel.app"><b>Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/dribloucaiu-page">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://joao-batista-portfolio.vercel.app"><img src="assets/card-portfolio.jpg" width="100%" alt="Portfólio no computador e no celular"></a>
+<h3>Portfólio</h3>
+<p>O site que reúne o case de cada projeto, com trailers e animações, em português e inglês.</p>
+<p><sub>React · TypeScript · Vite · Tailwind CSS</sub></p>
+<p><a href="https://joao-batista-portfolio.vercel.app"><b>Ver site</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/portfolio">Código</a></p>
+</td>
+</tr>
 </table>
-
-## Mais projetos
-
-| Projeto | O que é | Links |
-|---|---|---|
-| **P.O.N.T.E.** | Habilidades de jovens reconhecidas por empresas, com um assistente de conversa<br>🏆 <b>1º lugar em Melhor Ideia</b> | [Demo](https://ponte-demo.vercel.app)&nbsp;·&nbsp;[Código](https://github.com/joaobatis1a/ponte) |
-| **Benevo** | Doações de roupas, calçados e brinquedos para ONGs<br>🏆 <b>2º lugar geral e 1º lugar em Alinhamento com a ODS</b> | [Demo](https://benevo-demo.vercel.app)&nbsp;·&nbsp;[Código](https://github.com/joaobatis1a/benevo) |
-| **VESSA** | Landing page de moda com um fio que acompanha a rolagem | [Demo](https://vessa-atelie.vercel.app)&nbsp;·&nbsp;[Código](https://github.com/joaobatis1a/vessa) |
-| **Nina&nbsp;Brinquedos** | Loja virtual com busca, filtros, carrinho e checkout simulado | [Demo](https://ninabrinquedos-mvp.vercel.app)&nbsp;·&nbsp;[Código](https://github.com/joaobatis1a/ninabrinquedos) |
-| **Rafaela&nbsp;Ferreira** | Site de arquitetura comercial com maquete 3D em Three.js (projeto de portfólio) | [Demo](https://rafa-portfolio-eta.vercel.app)&nbsp;·&nbsp;[Código](https://github.com/joaobatis1a/rafa-portfolio) |
-| **Alvorada&nbsp;Verde** | Site de incorporadora fictícia, com vitrine e página por imóvel | [Demo](https://alvorada-verde.vercel.app)&nbsp;·&nbsp;[Código](https://github.com/joaobatis1a/alvoradaverde-page) |
-| **Driblou&nbsp;Caiu** | Site de um clube de Pro Clubs, com painel para registrar partidas | [Demo](https://dribloucaiu-landing.vercel.app)&nbsp;·&nbsp;[Código](https://github.com/joaobatis1a/dribloucaiu-page) |
 
 ## Stack
 
@@ -95,17 +149,7 @@ Sou desenvolvedor front-end, no 5º período de Análise e Desenvolvimento de Si
 | Qualidade e entrega | Git, GitHub, Playwright, Lighthouse, Vite, Vercel |
 | Método | Scrum (Scrum Master e Product Owner), revisão de código por pull request |
 
-## Trajetória
-
-| Quando | O quê |
-|---|---|
-| 2025 a 2027 | Análise e Desenvolvimento de Sistemas, Centro Universitário UNIFAFIRE |
-| 11/2025 até hoje | Assistente administrativo (Jovem Aprendiz), Grupo ACLF, onde nasceu o Praxis |
-| 2026 | Hacka Business, Avanade: trilha de IA generativa, Scrum e Design Thinking |
-| 2026 | DIO Campus Expert, turma 16 |
-| 2022 a 2024 | Ensino Médio Técnico em TI, Senac |
-
-Idiomas: português nativo, inglês intermediário e espanhol intermediário.
+Idiomas: português nativo, inglês e espanhol intermediários.
 
 ## Frontista
 

@@ -188,7 +188,7 @@ Paulista, PE 📍
       <img src="./img/spacer.png" width="380" height="1" alt=""/>
       <p align="center"><img height="40" src="https://img.shields.io/badge/BENEVO-3B82F6?style=flat-square&logoColor=white"/></p>
       <p>Plataforma de doações que leva roupas,<br/>calçados e brinquedos de quem doa a<br/>quem precisa, com apoio de ONGs.</p>
-      <p><b>Papel:</b> Front-end lead & Scrum Master<br/>2º lugar geral e 1º lugar em Alinhamento com a ODS<br/><b>Período:</b> Jul a Dez 2026</p>
+      <p><b>Papel:</b> Front-end lead & Scrum Master<br/>2º lugar geral e 1º lugar em Alinhamento com a ODS<br/><b>Período:</b> Jul 2025 a Dez 2026</p>
       <p><img src="https://skillicons.dev/icons?i=html,css,js,java,mongodb" height="36"/></p>
       <p><a href="https://github.com/joaobatis1a/benevo"><img src="https://img.shields.io/badge/Repositório-171515?style=flat-square&logo=github&logoColor=white"/></a> <a href="https://benevo-demo.vercel.app/"><img src="https://img.shields.io/badge/Ver_Demo-3B82F6?style=flat-square&logoColor=white"/></a></p>
     </td>

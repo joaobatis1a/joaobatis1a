@@ -15,7 +15,7 @@
 
 ## < Sobre />
 
-Sou **João Batista Neto**, desenvolvedor front-end e estudante do 4º período de Análise e Desenvolvimento de Sistemas no **Centro Universitário UNIFAFIRE**, com formação técnica em TI pelo Senac. Estou buscando **estágio em front-end**.
+Sou **João Batista Neto**, desenvolvedor front-end e estudante do 5º período de Análise e Desenvolvimento de Sistemas no **Centro Universitário UNIFAFIRE**, com formação técnica em TI pelo Senac. Estou buscando **estágio em front-end**.
 
 Trabalho principalmente com **React, Next.js e TypeScript**, do protótipo no Figma ao deploy na Vercel. Nos projetos solo, como o Kairos e o Praxis, também cuidei do banco no Supabase, com Row Level Security e dados em tempo real. Na Nyxa, rodei e depurei 41 testes E2E com Playwright.
 

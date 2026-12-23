@@ -15,7 +15,7 @@ Sou desenvolvedor front-end de Paulista, PE, técnico em TI pelo Senac e no 5º 
 
 - **4 projetos com 1º lugar** em banca da UNIFAFIRE
 - **Liderança de equipes** como Scrum Master, líder técnico e Product Owner
-- **13 projetos no ar**, e um deles eu uso no meu próprio trabalho
+- **13 projetos no ar**, e um deles nasceu de um problema do meu trabalho
 
 ## Projetos
 
@@ -41,7 +41,7 @@ Sou desenvolvedor front-end de Paulista, PE, técnico em TI pelo Senac e no 5º 
 <td width="50%" valign="top">
 <a href="https://praxis-ged.vercel.app"><img src="https://raw.githubusercontent.com/joaobatis1a/praxis/main/docs/img/preview.png" width="100%" alt="Praxis no computador e no celular"></a>
 <h3>Praxis</h3>
-<p>Documentos, procedimentos e avisos da empresa num só lugar, com acesso por cargo. Nasceu de um problema do meu trabalho e é usado na minha rotina.</p>
+<p>Documentos, procedimentos e avisos da empresa num só lugar, com acesso por cargo. Nasceu de um problema do meu trabalho, e fiz sozinho do banco ao deploy.</p>
 <p><sub>React · TypeScript · Tailwind CSS · Vite · Supabase · PWA</sub></p>
 <p><a href="https://praxis-ged.vercel.app"><b>Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/praxis">Código</a></p>
 </td>
@@ -83,7 +83,7 @@ Sou desenvolvedor front-end de Paulista, PE, técnico em TI pelo Senac e no 5º 
 <a href="https://benevo-demo.vercel.app"><img src="https://raw.githubusercontent.com/joaobatis1a/benevo/main/docs/img/preview.png" width="100%" alt="Benevo no computador e no celular"></a>
 <h3>Benevo</h3>
 <p>🏆 <b>2º lugar geral e 1º lugar em Alinhamento com a ODS</b></p>
-<p>Doações de roupas, calçados e brinquedos, com uma área para doador, beneficiário e ONG. Liderei o front-end e fui Scrum Master em todos os sprints.</p>
+<p>Doações de roupas, calçados e brinquedos num varal que atravessa o site, com uma área para doador, beneficiário e ONG. Liderei o front-end e fui Scrum Master em todos os sprints.</p>
 <p><sub>HTML · CSS · JavaScript · Java · MongoDB</sub></p>
 <p><a href="https://benevo-demo.vercel.app"><b>Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/joaobatis1a/benevo">Código</a></p>
 </td>
